@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clobr-charts"
+version = "1.0.1"
+description = "Charts v1.0.1 made by Clobr: Open-Source Interactive Candlestick, Technical Indicator & Put-Call Parity Charting App with a Hardened Loopback Charles Schwab OAuth2 Market Data Configurator."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Clobr"}]
+dependencies = ["numpy>=1.26", "fastapi>=0.110", "uvicorn>=0.29"]
+
+[project.scripts]
+clobr-charts = "charts_app:main"
+
+[tool.setuptools]
+py-modules = ["charts_app"]
+packages = ["charts"]
